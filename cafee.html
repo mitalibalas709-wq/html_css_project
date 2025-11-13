@@ -1,0 +1,148 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>The Heaven Coffee</title>
+    <link rel="stylesheet" href="cafee.css">
+</head>
+<body>
+    <!-- Navbar -->
+    <nav class="navbar">
+        <h1 class="logo">The heaven coffee</h1>
+        <ul class="nav-links">
+            <li class="active"><a href="#"></a>Home</li>
+            <li><a href="#"></a>About</li>
+            <li><a href="#"></a>Menu</li>
+            <li><a href="#"></a>Order</li>
+            <li class="ctn"><a href="#"></a>Contact Us</li>
+        </ul>
+        <img src="menu.jpg" alt="" class="menu-btn">
+    </nav>
+    <header>
+        <div class="header-content">
+            <h2>The purpose of our lives is to be happy</h2>
+            <div class="line"></div>
+            <h1>PROGRESS NOT PERFECTION</h1>
+            <a href="#" class="ctn">Learn More</a>
+        </div>
+    </header>
+
+
+    <section>
+        <div class="sec2">
+            <h1>OUR SERVICE</h1>
+            <div class="line"></div>
+            <div class="container">
+                <div>
+                    <img src="service5.jpg" alt="">
+                    <h4>Service Name</h4>
+                    <i class="fa-solid fa-arrow-right"></i>
+                </div>
+
+                <div>
+                    <img src="service2.jpg" alt="">
+                    <h4>Service Name</h4>
+                    <i class="fa-solid fa-arrow-right"></i>
+                </div>
+
+                <div>
+                    <img src="service3.jpg" alt="">
+                    <h4>Service Name</h4>
+                    <i class="fa-solid fa-arrow-right"></i>
+                </div>
+
+                <div>
+                    <img src="service4.jpg" alt="">
+                    <h4>Service Name</h4>
+                    <i class="fa-solid fa-arrow-right"></i>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="explore">
+        <div class="explore-content">
+            <h1>EXPLORE THE CAFFEE</h1>
+            <div class="line"></div>
+            <p>What is coffee? Coffee is a beverage brewed from the roasted and ground seeds of the tropical evergreen coffee plant. Coffee is one of the three most popular beverages in the world (alongside water and tea), and it is one of the most profitable international commodities.</p>
+            <a href="#" class="ctn">Learn More</a>
+        </div>
+    </section>
+
+    <section class="sec3">
+        <div> 
+            <img src="about.jpg" alt="cup">
+        </div>
+        <div>
+            <h1>ABOUT US</h1>
+            <p>The Most Successful people learn something new each day.
+                Knowledge is Endless and Personal Growth is Continuous.
+                Always Seek more.The secret of success is to make your
+                mind work for you-not against you.This means constantly
+                being positive, constantly setting up challenges you
+                can meet-either today,next week,or next month etc.Give 
+                yourself compassion when you are afraid of the next phase.
+                It could be that you are not ready, but here's the thing- 
+                sometimes you can't get ready for the next phase. The phase 
+                makes you ready as you go through it. Allow the fear you have 
+                for the next phase to fade away and allow your life to harmoniously flow.
+            </p>
+            <button class="btn-1">Read More</button>
+        </div>
+    </section>
+
+    <section>
+        <div class="sec4">
+            <h1>
+                CONTACT US
+            </h1>
+            <div class="container">
+                <div>
+                    <h3>EMAIL:</h3>
+                    <p>ABCDE@gmail.com</p>
+                    <h3>PHONE:</h3>
+                    <p>0123456789</p>
+                    <h3>ADDRESS:</h3>
+                    <p><pre>
+Lorem ipsum dolor sit amet consectetur adipisicing elit. 
+Ipsam quia temporibus expeditaqui architecto adipisci 
+quo, provident tempora distinctio nesciunt voluptatem 
+repellendus laudantium ipsam ab officiis animi. Blanditi
+                    </pre></p>
+                </div>
+                <div>
+                    <form action="">
+                        <input type="text" placeholder="Name">
+                        <input type="text" placeholder="User Name">
+                        <input type="email" placeholder="Email">
+                        <input type="password" placeholder="Password">
+                        <button type="submit" class="btn-1">Submit Form</button>
+                    </form>
+                </div>
+                <div></div>
+                <div>
+                    <a href="#"><i class="fa-brands fa-facebook"></i></a>
+                    <a href="#"><i class="fa-brands fa-twitter"></i></a>
+                    <a href="#"><i class="fa-brands fa-instagram"></i></a>
+                    <a href="#"><i class="fa-brands fa-youtube"></i></a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="footer">
+        <p>Phone: 0123456789 | Email: ABCD@gmail.com</p>
+        <p>Design By MR Balas</p>
+    </section>
+
+    <script>
+        const menuBtn = document.querySelector('.menu-btn')
+        const navlinks = document.querySelector('.nav-links')
+
+        menuBtn.addEventListener('click',()=>{
+            navlinks.classList.toggle('mobile-menu')
+        });
+    </script>
+</body>
+</html>
